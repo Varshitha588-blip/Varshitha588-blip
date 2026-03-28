@@ -21,11 +21,6 @@
 
 ---
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=Varshitha588-blip&show_icons=true)
-
----
-
 ## 🌱 Currently Learning
 - Advanced DSA  
 - System Design  
